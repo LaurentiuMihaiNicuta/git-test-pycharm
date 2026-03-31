@@ -21,6 +21,8 @@ class Book(db.Model):
 with app.app_context():
     db.create_all()
 
+new = 2
+
 
 
 @app.route("/")
